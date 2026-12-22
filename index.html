@@ -3,12 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FIFA Infinity - FIFA 16 MOBILE</title>
-    
+    <title>Apex Creations - FIFA 16 MOBILE</title>
+
+    <!-- Monetag Verification -->
     <meta name="monetag" content="c82d951d5568b717db93e24306901e86">
-    <script>(function(s){s.dataset.zone='12524905',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
-    <script>(function(s){s.dataset.zone='12524991',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
-   <script>(function(s){s.dataset.zone='12525030',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -17,20 +16,19 @@
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: #f4f4f4;
-            color: #333;
-            line-height: 1.6;
-        }
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #ffffff;       /* exact grey from your image */
+    color: #333;
+    line-height: 1.6;
+}
 
-        .mobile-container {
-            max-width: 480px;
-            margin: 0 auto;
-            background-color: #ffffff;
-            min-height: 100vh;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-            overflow: hidden;
-        }
+.mobile-container {
+    background-color: #ffffff;   /* back to white */
+}
+    min-height: 100vh;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
 
         img {
             -webkit-user-drag: none;
@@ -42,12 +40,17 @@
             pointer-events: none;
         }
 
+        .ad-slot img {
+            pointer-events: auto !important;
+            cursor: pointer;
+        }
+
         /* HEADER */
         .header-image-container {
             width: 100%;
             height: 200px;
             background-color: #0b1b2a;
-            background-image: url('https://i.postimg.cc/0y8fqXWn/img-u7533200208339355313-1-give-the-picture-in-full-hd-remove-the-search-pane-change-text-centre-to.jpg');
+            background-image: url('https://i.postimg.cc/SstXvqJJ/apex-creations-short-url-960x400.png');
             background-size: cover;
             background-position: center;
             position: relative;
@@ -55,6 +58,143 @@
             align-items: flex-end;
             padding: 20px;
         }
+        .comment-section {
+    margin-top: 24px;
+    margin-bottom: 40px;
+    padding-top: 20px;
+    border-top: 2px solid #000;
+}
+
+.comment-section .section-heading {
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #222;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #1a9ce3;
+}
+
+.comment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.comment-item {
+    background: #f9f9f9;
+    border: 1px solid #e2e2e2;
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+.comment-author {
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1a9ce3;
+    margin-bottom: 3px;
+}
+
+.comment-text {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.fake-comment-box {
+    background: #fff;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    padding: 14px 12px;
+    margin-top: 14px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.fake-comment-title {
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+#fakeEmailStep input[type="email"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 10px;
+    outline: none;
+}
+
+#fakeEmailStep button,
+.fake-code-area button {
+    width: 100%;
+    background: #1a9ce3;
+    color: #fff;
+    border: 0;
+    border-radius: 6px;
+    padding: 10px 12px;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#fakeEmailStep button:hover,
+.fake-code-area button:hover {
+    background: #1580bc;
+}
+
+.fake-code-area {
+    display: none;
+    margin-top: 12px;
+    text-align: center;
+}
+
+.fake-code-area.show {
+    display: block;
+}
+
+.fake-code-msg {
+    font-size: 13px;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.fake-code-inputs {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.fake-code-inputs input {
+    width: 42px;
+    height: 42px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    outline: none;
+}
+
+.fake-code-status {
+    font-size: 12px;
+    color: #c0392b;
+    margin-top: 6px;
+    display: none;
+}
+
+.fake-code-status.show {
+    display: block;
+}
 
         .dropdown-container { width: 100%; position: relative; margin-bottom: 10px; }
 
@@ -84,21 +224,27 @@
         }
 
         /* ==========================================================
-           SLIDING AD SLOT (like FIFA Infinity banner ads)
+           SLIDING AD SLOT — FULL WIDTH 480x80
            ========================================================== */
-        .ad-slot-wrap {
-            padding: 10px 14px 2px;
-            background: #fff;
-        }
+        .a.ad-slot-wrap {
+    padding: 6px 0 2px;
+    background: #999999;
+}
 
         .ad-slot {
             position: relative;
             width: 100%;
-            border: 1px solid #e0e0e0;
-            border-radius: 4px;
-            background: #f8f8f8;
+            height: 80px;
+            border-top: 1px solid #e0e0e0;
+            border-bottom: 1px solid #e0e0e0;
+            border-left: 0;
+            border-right: 0;
+            border-radius: 0;
+            background: #0b1b2a;
             overflow: hidden;
             touch-action: pan-y;
+            user-select: none;
+            -webkit-user-select: none;
         }
 
         .ad-slot .ad-badge {
@@ -127,39 +273,26 @@
         .ad-slide {
             flex: 0 0 100%;
             width: 100%;
-            min-height: 68px;
+            height: 80px;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 6px;
+            padding: 0;
+            margin: 0;
             text-decoration: none;
             color: inherit;
         }
 
         .ad-slide img {
-            max-width: 100%;
-            max-height: 90px;
-            display: block;
-            object-fit: contain;
-            pointer-events: auto; /* allow clicking ad image */
-        }
-
-        .ad-placeholder {
             width: 100%;
-            min-height: 64px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 11px;
-            color: #aaa;
-            font-family: 'Oswald', Arial, sans-serif;
-            letter-spacing: 0.5px;
-            border: 1px dashed #ccc;
-            border-radius: 3px;
-            background: #fafafa;
+            height: 80px;
+            max-width: none;
+            max-height: none;
+            display: block;
+            object-fit: cover;
+            border-radius: 0;
         }
 
-        /* Content */
         .content-area { padding: 16px 20px 20px; touch-action: pan-y; }
 
         .breadcrumbs {
@@ -209,7 +342,7 @@
         .post-meta {
             display: flex;
             align-items: center;
-            font-size: 14px;
+            font-size: 12px;
             color: #888;
             margin-bottom: 20px;
             gap: 15px;
@@ -240,7 +373,7 @@
             margin-bottom: 15px;
         }
 
-        .article-body .underline { text-decoration: underline; font-weight: 500; }
+        .article-cuerpo .underline { text-decoration: underline; font-weight: 500; }
 
         .installation-list {
             margin-left: 20px;
@@ -252,9 +385,28 @@
 
         .installation-list li { margin-bottom: 8px; }
 
-        .download-section { margin: 30px 0; text-align: center; }
-        .pc-graphic { max-width: 200px; margin: 0 auto 20px auto; display: block; }
+       .download-graphics {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
 
+.download-graphics .pc-graphic {
+    width: 140px;
+    max-width: 55%;
+    margin: 0;
+    display: block;
+}
+
+.download-graphics .apex-mascot {
+    width: 74px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    pointer-events: auto;
+}
         .download-box {
             border: 1px solid #ccc;
             border-radius: 15px;
@@ -374,45 +526,34 @@
 
         .warning-inline strong { color: #b26a00; }
 
-        /* BIG PREVIEW + WATERMARK */
-        .img-wrap {
-            position: relative;
-            display: block;
-            overflow: hidden;
-            border: 1px solid #ddd;
-            border-radius: 2px;
-            margin-bottom: 20px;
-        }
+        /* KIT PREVIEW IMAGES (NO WATERMARK) */
+      .img-wrap {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border: 1px solid #777;
+    border-radius: 2px;
+    margin-bottom: 20px;
+}
 
-        .img-wrap img {
-            width: 100%;
-            display: block;
-            height: 320px;
-            object-fit: cover;
-            object-position: center top;
-        }
+/* Default first image */
+.img-wrap img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    object-position: center top;
+}
 
-        .watermark {
-            position: absolute;
-            right: 10px;
-            top: 50%;
-            transform: translateY(-50%);
-            pointer-events: none;
-            font-family: 'Oswald', Arial, sans-serif;
-            font-weight: 700;
-            font-size: 13px;
-            letter-spacing: 2px;
-            color: rgba(255,255,255,0.85);
-            text-shadow: 0 0 4px rgba(0,0,0,0.7);
-            background: rgba(0,0,0,0.35);
-            padding: 3px 8px;
-            border-radius: 4px;
-            user-select: none;
-            writing-mode: vertical-rl;
-            text-orientation: mixed;
-        }
-
-        .watermark::after { content: 'RF16'; }
+/* Second image: 2048x1152 (16:9) */
+#kitImage2 {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2048 / 1152;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
 
         /* SCREENS */
         .screen { display: none; }
@@ -423,22 +564,31 @@
             to { opacity: 1; transform: translateX(0); }
         }
 
+        /* BLUE GO TO ALL KITS BUTTON */
         .back-to-kits {
             display: inline-block;
-            background: #f0f0f0;
-            color: #333;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-            padding: 6px 12px;
-            font-size: 13px;
+            background: #1a9ce3;
+            color: #ffffff;
+            border: 1px solid #1580bc;
+            border-radius: 6px;
+            padding: 8px 16px;
+            font-family: 'Oswald', Arial, sans-serif;
+            font-size: 14px;
             font-weight: 600;
+            letter-spacing: 0.4px;
             cursor: pointer;
-            margin-bottom: 12px;
+            margin-bottom: 14px;
+            box-shadow: 0 2px 6px rgba(26,156,227,0.35);
+            transition: background .15s ease, transform .1s ease;
         }
 
-        .back-to-kits:hover { background: #e4e4e4; }
+        .back-to-kits:hover,
+        .back-to-kits:active {
+            background: #1580bc;
+            transform: translateY(-1px);
+        }
 
-        /* CAROUSEL */
+        /* SHOWCASE CAROUSELS */
         .carousel {
             position: relative;
             width: 100%;
@@ -575,65 +725,6 @@
             background: #f0fdf4;
         }
 
-        /* MORE MODS */
-        .older-section {
-            border-top: 1px solid #eee;
-            padding-top: 25px;
-            margin-top: 10px;
-            margin-bottom: 30px;
-        }
-
-        .section-heading {
-            font-size: 18px;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: #222;
-            margin-bottom: 18px;
-            padding-bottom: 8px;
-            border-bottom: 2px solid #000;
-        }
-
-        .mods-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 14px;
-        }
-
-        .mod-card {
-            display: block;
-            text-decoration: none;
-            color: inherit;
-            border: 1px solid #e2e2e2;
-            border-radius: 6px;
-            overflow: hidden;
-            background: #fff;
-            cursor: pointer;
-        }
-
-        .mod-thumb-wrap {
-            position: relative;
-            width: 100%;
-            aspect-ratio: 16 / 9;
-            background: #0b1b2a;
-            overflow: hidden;
-        }
-
-        .mod-thumb { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .mod-body { padding: 10px; }
-
-        .mod-title {
-            font-size: 14px;
-            line-height: 1.35;
-            color: #222;
-            margin-bottom: 8px;
-            display: -webkit-box;
-            -webkit-line-clamp: 2;
-            -webkit-box-orient: vertical;
-            overflow: hidden;
-            min-height: 38px;
-        }
-
         .feature-list {
             margin-left: 20px;
             margin-bottom: 25px;
@@ -643,41 +734,122 @@
         }
 
         .feature-list li { margin-bottom: 8px; }
+
+        /* ADBLOCK OVERLAY */
+        .adblock-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 99999;
+            background: transparent;
+            pointer-events: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .adblock-overlay.show {
+            display: flex;
+        }
+
+        .adblock-box {
+            pointer-events: auto;
+            max-width: 300px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 18px 16px;
+            border: 1px solid #dcdcdc;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+        }
+
+        .adblock-title {
+            font-family: 'Oswald', Arial, sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: #111;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+            letter-spacing: 0.4px;
+        }
+
+        .adblock-text {
+            font-family: 'Oswald', Arial, sans-serif;
+            font-size: 14px;
+            color: #444;
+            line-height: 1.45;
+        }
     </style>
 </head>
 <body>
 
-<div class="mobile-container">
+<!-- Hidden bait for adblock detection -->
+<div id="ad-bait" class="adsbox ad-banner adsbygoogle pub_300x250 text-ad" style="height:12px; width:12px; position:absolute; left:-9999px; top:-9999px;">&nbsp;</div>
 
-    <div class="header-image-container">
-        <div class="dropdown-container">
-            <select>
-                <option value="fifa16">— FIFA 16</option>
-            </select>
+<!-- Adblock Notice -->
+<div class="adblock-overlay" id="adblockOverlay">
+    <div class="adblock-box">
+        <div class="adblock-title">Ad Blocker Detected</div>
+        <div class="adblock-text">
+            Please disable your ad blocker to support <b>the Website</b>.<br>
+            Our Mods are free — ads keep the site Active.
         </div>
     </div>
+</div>
 
-    <div class="warning-strip">
-        ⚠️ Share using the <strong>original link</strong> &amp; give <strong>proper credit</strong> — kits are branded with <strong>RF16</strong> logo &amp; watermarks.
+<div class="mobile-container">
+<div class="header-image-container"></div>
+
+
+<div class="header-tagline"></div>
+
+<div class="warning-strip">
+        ⚠️ Share using the <strong>original link</strong> &amp; give <strong>proper credit</strong> — every mod branded with Apex •<strong>RF16</strong> logo. 
     </div>
 
-    <!-- ===== SLIDING AD SLOT ===== -->
+    <!-- ===== 9-SLIDE SLIDING AD PANEL ===== -->
     <div class="ad-slot-wrap">
         <div class="ad-slot" id="adSlider">
             <span class="ad-badge">Ad</span>
             <div class="ad-track" id="adTrack">
-                <!-- Ad 1 — replace with your banner image + link -->
-                <a class="ad-slide" href="https://your-ad-link-1.com" target="_blank" rel="noopener">
-                    <img src="https://i.postimg.cc/QCF14pVj/android-logo-cutout.png" alt="Ad 1">
+
+                <a class="ad-slide" href="https://uplcm.com/4/12528803" target="_blank" rel="noopener">
+                    <img src="https://i.postimg.cc/T3HrJDkk/Hollywood-Bets-Purple-Banner.png" alt="Ad 1">
                 </a>
-                <!-- Ad 2 -->
-                <a class="ad-slide" href="https://your-ad-link-2.com" target="_blank" rel="noopener">
-                    <img src="https://i.postimg.cc/YqZ0f51v/download-modsfire-final.png" alt="Ad 2">
+
+                <a class="ad-slide" href="https://uplcm.com/4/12528803" target="_blank" rel="noopener">
+                    <img src="https://i.postimg.cc/ZKj3JMdY/racik-960x160.png" alt="Ad 2">
                 </a>
-                <!-- Ad 3 -->
-                <a class="ad-slide" href="https://your-ad-link-3.com" target="_blank" rel="noopener">
-                    <img src="https://i.postimg.cc/9QQcqVgm/MEDIAFIRE-DOWNLOAD-BT.png" alt="Ad 3">
+
+                <a class="ad-slide" href="https://uplcm.com/4/12528803" target="_blank" rel="noopener">
+                    <img src="https://i.postimg.cc/CLK5sLzt/rexona-960x160.png" alt="Ad 3">
                 </a>
+
+                <a class="ad-slide" href="https://uplcm.com/4/12528803" target="_blank" rel="noopener">
+                    <img src="https://i.postimg.cc/hG0RYTwg/doritos-960x160.png" alt="Ad 4">
+                </a>
+
+                <a class="ad-slide" href="https://uplcm.com/4/12528803" target="_blank" rel="noopener">
+                    <img src="https://i.postimg.cc/LsFmwH8y/kingsley-960x160.png" alt="Ad 5">
+                </a>
+
+                <a class="ad-slide" href="https://uplcm.com/4/12528803" target="_blank" rel="noopener">
+                    <img src="https://i.postimg.cc/2ybJCZHz/all-gold-960x160-no-curve.png" alt="Ad 6">
+                </a>
+
+                <a class="ad-slide" href="https://uplcm.com/4/12528803" target="_blank" rel="noopener">
+                    <img src="https://i.postimg.cc/G3TdL8TD/frutiya-960x160.png" alt="Ad 7">
+                </a>
+
+                <a class="ad-slide" href="https://uplcm.com/4/12528803" target="_blank" rel="noopener">
+                    <img src="https://i.postimg.cc/yNNCwkzB/indofood-blue-960x160.png" alt="Ad 8">
+                </a>
+
+                <a class="ad-slide" href="https://uplcm.com/4/12528803" target="_blank" rel="noopener">
+                    <img src="https://i.postimg.cc/LsFmwH8y/kingsley-960x160.png" alt="Ad 9">
+                </a>
+
             </div>
         </div>
     </div>
@@ -736,17 +908,15 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
             </div>
 
             <div class="page-title-container">
-                <h1 class="page-title">FIFA 16 Android</h1>
+                <h1 class="page-title">FIFA 16 Mobile</h1>
                 <span class="rss-icon">)))</span>
             </div>
 
             <h2 class="article-title">Kits Pack</h2>
 
             <p class="post-excerpt">
-                Free original kits for FIFA 16 Mobile — 2026/27 season sets. Made from scratch by ZWELI 16.
-                Each kit includes shirt, shorts and socks in .rx3 format. Tap a kit to see full details and download links.
+                
             </p>
-
             <div class="kits-grid" id="kitsGrid"></div>
 
             <div class="article-body">
@@ -763,7 +933,7 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
 
         <!-- KIT DETAIL -->
         <div class="screen" id="screen-kitDetail">
-            <button class="back-to-kits" onclick="showScreen('kits')">← All Kits</button>
+            <button class="back-to-kits" onclick="showScreen('kits')">← Go to All Kits</button>
 
             <div class="breadcrumbs">
                 <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
@@ -775,7 +945,7 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
             <div class="post-meta">
                 <div class="author">
                     <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
-                    ZWELI 16
+                    ApexCreationsFounder
                 </div>
                 <div class="date">
                     <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
@@ -783,12 +953,17 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
                 </div>
             </div>
 
+            <!-- IMAGE 1 (ABOVE DESCRIPTION) — NO WATERMARK -->
             <div class="img-wrap">
-                <img id="kitImage" src="https://i.postimg.cc/Gh9MB5P5/IMG-20261028-WA0059.jpg" alt="Kit preview">
-                <div class="watermark"></div>
+                <img id="kitImage" src="https://i.postimg.cc/Gh9MB5P5/IMG-20261028-WA0059.jpg" alt="Kit preview 1">
             </div>
 
             <p class="post-excerpt" id="kitDesc"></p>
+
+            <!-- IMAGE 2 (UNDER DESCRIPTION) — NO WATERMARK -->
+            <div class="img-wrap">
+                <img id="kitImage2" src="https://i.postimg.cc/Gh9MB5P5/IMG-20261028-WA0059.jpg" alt="Kit preview 2">
+            </div>
 
             <div class="warning-inline">
                 ⚠️ Share using the <strong>original link</strong> &amp; give <strong>proper credit</strong> — this kit is branded with <strong>RF16</strong> logo &amp; watermark.
@@ -808,18 +983,20 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
 
                 <p class="underline">Installation:</p>
                 <ol class="installation-list">
-                    <li>Download the file and extract it anywhere.</li>
-                    <li>Copy the “data” folder to your FIFA 16 directory</li>
+                    <li>Download the "kit file" and extract it .</li>
+                    <li>Copy the "kit"  to this path (Android/data/com.ea.gp.fifaworld/data/sceneassets/kit) as shown above</li>
                     <li>Regenerate and play!</li>
                 </ol>
 
                 <p><b>Notes:</b> It is recommended to install on a clean FIFA 16 Mobile copy. Create a new in-game profile if you experience crashes. For any bugs, report with a crashlog.</p>
 
-                <p><b>Credits:</b> ZWELI 16 — kit design, textures, packaging. FIFA Infinity — branding and hosting.</p>
+                <p><b>Credits:</b> ZWELI 16 — kit design, textures, packaging.  — branding and hosting.</p>
 
-                <div class="download-section">
-                    <img class="pc-graphic" src="https://i.postimg.cc/QCF14pVj/android-logo-cutout.png" alt="Android Download">
-
+               <div class="download-section">
+    <div class="download-graphics">
+        <img class="pc-graphic" src="https://i.postimg.cc/QCF14pVj/android-logo-cutout.png" alt="Android Download">
+        <img class="apex-mascot" src="https://i.postimg.cc/PJwbjKpR/apex-saying-hii-transparent.png" alt="Apex FIFA 16">
+    </div>
                     <div class="download-box">
                         <a href="#" class="server-btn" id="kitLink1">
                             <img src="https://i.postimg.cc/YqZ0f51v/download-modsfire-final.png" alt="Download Server 1">
@@ -847,31 +1024,45 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
                         <img class="author-avatar" src="https://i.postimg.cc/4d16MfJf/img-u7533195073908633270-1-pls-change-the-dark-gold-text-to-light-gold.jpg" alt="Author Avatar">
                     </div>
                 </div>
-
-                <div class="older-section">
-                    <div class="section-heading">More FIFA 16 Mods</div>
-                    <div class="mods-grid" id="moreModsGrid"></div>
-                </div>
             </div>
         </div>
 
     </div>
 </div>
 
-<audio id="previewMusic" preload="none">
-    <source src="song.mp3" type="audio/mpeg">
-</audio>
-
-<button id="previewBtn" onclick="togglePreview()" style="
-    position:fixed; bottom:16px; right:16px; z-index:999;
-    background:#1a9ce3; color:#fff; border:0; border-radius:50%;
-    width:48px; height:48px; font-size:20px; cursor:pointer;
-    box-shadow:0 2px 8px rgba(0,0,0,.3);
-">▶</button>
-
 <script>
+    /* REAL ADBLOCK DETECTION */
+    function isAdBlockOn() {
+        const bait = document.getElementById('ad-bait');
+        if (!bait) return false;
+        const style = getComputedStyle(bait);
+        return (
+            bait.offsetHeight === 0 ||
+            bait.offsetWidth === 0 ||
+            style.display === 'none' ||
+            style.visibility === 'hidden' ||
+            style.opacity === '0'
+        );
+    }
+
+    function updateAdBlockBanner() {
+        const overlay = document.getElementById('adblockOverlay');
+        if (!overlay) return;
+        if (isAdBlockOn()) {
+            overlay.classList.add('show');
+        } else {
+            overlay.classList.remove('show');
+        }
+    }
+
+    window.addEventListener('load', () => {
+        updateAdBlockBanner();
+        setInterval(updateAdBlockBanner, 1200);
+    });
+
     /* IMAGE PROTECTION */
     document.addEventListener('contextmenu', (e) => {
+        if (e.target.closest('.ad-slot')) return;
         if (e.target.tagName === 'IMG' || e.target.closest('.img-wrap') || e.target.closest('.carousel')) {
             e.preventDefault();
             return false;
@@ -879,6 +1070,7 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
     });
 
     document.addEventListener('dragstart', (e) => {
+        if (e.target.closest('.ad-slot')) return;
         if (e.target.tagName === 'IMG') {
             e.preventDefault();
             return false;
@@ -894,47 +1086,75 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
         document.querySelectorAll('.screen').forEach(s => {
             s.classList.toggle('active', s.id === 'screen-' + name);
         });
+        
         if (updateHash) {
             history.replaceState(null, '', location.pathname + location.search);
         }
         window.scrollTo(0, 0);
     }
 
-    /* ==========================================================
-       YOUR KIT DATA — EDIT HERE
-       ========================================================== */
+    /* KIT DATA — image = top, image2 = under description */
     const kits = {
-        kit1: {
-            title: "Kit 1 — Home",
-            image: "https://i.postimg.cc/Gh9MB5P5/IMG-20261028-WA0059.jpg",
-            desc: "<b>Home Kit — 2026/27 Season</b><br>Full home set: shirt, shorts and socks in .rx3 format. Clean collar design with subtle chest pattern and matching number font. Original work made from scratch — no ripped assets.<br><b>Compatibility:</b> FIFA 16 Mobile<br><b>Install:</b> extract, copy the data folder, regenerate and play.",
-            link1: "https://drive.google.com/YOUR-LINK-1",
-            link2: "https://drive.google.com/YOUR-LINK-2"
-        },
+       kit1: {
+    title: "Getafe CF - Home kit 26/27",
+    image: "https://i.postimg.cc/NM5XJVv4/not-player-skin.webp",
+    image2: "https://i.postimg.cc/9F16VnY8/on-the-left.webp",
+    desc: "<b>Getafe CF - Home Kit — 2026/27 Season</b><br>Full home set: shirt, shorts and socks in .rx3 format. Clean Navy design with subtle chest pattern and matching Vecnite blue shorts, socks. Original work made from scratch — no ripped assets.",
+    link1: "https://cuty.io/CowxUXfZu9",
+    link2: "https://lku.to/6jpeXVuk",
+},
         kit2: {
-            title: "Kit 2 — Away",
-            image: "https://i.postimg.cc/Gh9MB5P5/IMG-20261028-WA0059.jpg",
-            desc: "<b>Away Kit — 2026/27 Season</b><br>White base with dark trim, designed for night matches. Full set (shirt, shorts, socks) in .rx3 format. Original design, tested on FIFA 16 Mobile.<br><b>Compatibility:</b> FIFA 16 Mobile<br><b>Install:</b> extract, copy the data folder, regenerate and play.",
-            link1: "https://drive.google.com/YOUR-LINK-1",
-            link2: "https://drive.google.com/YOUR-LINK-2"
+            title: "Real Sociedad- Home kit 26/27",
+            image: "https://i.postimg.cc/tT0gHCs8/use-this-pitch-on-that-picture.webp",
+            image2: "https://i.postimg.cc/9F16VnY8/on-the-left.webp",
+            desc: "<b><br>Away Kit — 2026/27 Season</b><br>White base with dark trim, designed for night matches. Full set (shirt, shorts, socks) in .rx3 format. Original design, tested on FIFA 16 Mobile.",
+            link1: "https://cuty.io/hHCCKxSsMruG",
+            link2: "https://lku.to/ocS8O"
         },
         kit3: {
-            title: "Kit 3 — Third",
-            image: "https://i.postimg.cc/Gh9MB5P5/IMG-20261028-WA0059.jpg",
-            desc: "<b>Third Kit — 2026/27 Season</b><br>Bold geometric pattern with high-contrast colors for visibility on pitch. Includes all kit textures in .rx3 format. Made from scratch by me.<br><b>Compatibility:</b> FIFA 16 Mobile<br><b>Install:</b> extract, copy the data folder, regenerate and play.",
-            link1: "https://drive.google.com/YOUR-LINK-1",
-            link2: "https://drive.google.com/YOUR-LINK-2"
+            title: "Stellenbosch — Home kit 26/27",
+            image: "https://i.postimg.cc/wj7J75q6/not-on-the-shorts.webp",
+            image2: "https://i.postimg.cc/9F16VnY8/on-the-left.webp",
+            desc: "<b>Third Kit — 2026/27 Season</b><br>Bold geometric pattern with high-contrast colors for visibility on pitch. Includes all kit textures in .rx3 format. Made from scratch by Zweli.",
+            link1: "https://cuty.io/hgMuLju",
+            link2: "https://lku.to/ngbe"
         },
         kit4: {
-            title: "Kit 4 — GK",
-            image: "https://i.postimg.cc/Gh9MB5P5/IMG-20261028-WA0059.jpg",
-            desc: "<b>Goalkeeper Kit — 2026/27 Season</b><br>Long-sleeve style with padded-look texture. Full GK set (shirt, shorts, socks) in .rx3 format. Original work — no ripped assets.<br><b>Compatibility:</b> FIFA 16 Mobile<br><b>Install:</b> extract, copy the data folder, regenerate and play.",
-            link1: "https://drive.google.com/YOUR-LINK-1",
-            link2: "https://drive.google.com/YOUR-LINK-2"
-        }
+            title: "Kaizer Chiefs - Home kit 26/27",
+            image: "https://i.postimg.cc/5ymChnfD/enhance-kit.webp",
+            image2: "https://i.postimg.cc/9F16VnY8/on-the-left.webp",
+            desc: "<b>Home  Kit — 2026/27 Season</b><br>Long-sleeve style with padded-look texture. ",
+            link1: "https://cuty.io/XbflZsO4W",
+            link2: "https://lku.to/XS6hHBxj"
+        },
+        kit5: {
+            title: "USM Alger - Home kit 26/27",
+            image: "https://i.postimg.cc/DwLVQ2Xv/enhance-kit-quality.webp",
+            image2: "https://i.postimg.cc/9F16VnY8/on-the-left.webp",
+            desc: "<b>Home Kit — 2026/27 Season</b><br>Long-sleeve style with padded-look texture. (shirt, shorts, socks) in .rx3 format. Original work — no ripped assets.",
+            link1: "https://cuty.io/uccaYXJE",
+            link2: "https://lku.to/1eJDS5"
+        },
+        
+         kit6: {
+            title: "JS Kabyile - Home Kit 26/27",
+            image: "https://i.postimg.cc/nz0K6Q6n/no-you-changed-the-arabic-text-ontop-of-mobilis.webp",
+            image2: "https://i.postimg.cc/9F16VnY8/on-the-left.webp",
+            desc: "<b>Home kit— 2026/27 Season</b><br>Long-sleeve style with padded-look texture.(shirt, shorts, socks) in .rx3 format. Original work — no ripped assets..",
+            link1: "https://cuty.io/GKs07yrcFmQr",
+            link2: "https://lku.to/byuq"
+        },
+         kit7: {
+            title: "EPL - Referee kit -Blue 26/27 ",
+            image: "https://i.postimg.cc/mDthgzPB/936119288-1030835433410439-4807314678089107671-n.webp",
+            image2: "https://i.postimg.cc/9F16VnY8/on-the-left.webp",
+            desc: "<b>Goalkeeper Kit — 2026/27 Season</b><br>Long-sleeve style with padded-look texture. Full GK set (shirt, shorts, socks) in .rx3 format. Original work — no ripped assets..",
+            link1: "https://cuty.io/gpEDhEuvM",
+            link2: "https://lku.to/kmaPlgXN"
+    }
     };
 
-    const kitOrder = ['kit1', 'kit2', 'kit3', 'kit4'];
+    const kitOrder = ['kit1', 'kit2', 'kit3', 'kit4',  'kit5', 'kit6', 'kit7'];
 
     /* AUTO-BUILD KIT CARDS */
     const kitsGrid = document.getElementById('kitsGrid');
@@ -956,29 +1176,13 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
         </div>`;
     }).join('');
 
-    /* AUTO-BUILD "MORE MODS" GRID */
-    const moreModsGrid = document.getElementById('moreModsGrid');
-    moreModsGrid.innerHTML = kitOrder.slice(0, 4).map(id => {
-        const k = kits[id];
-        return `
-        <a class="mod-card" href="#${id}" onclick="event.preventDefault(); openKit('${id}')">
-            <div class="mod-thumb-wrap">
-                <img class="mod-thumb" loading="lazy" src="${k.image}" alt="${k.title}">
-                <span class="mod-badge">Kits</span>
-            </div>
-            <div class="mod-body">
-                <div class="mod-title">${k.title}</div>
-                <span class="mod-download-tag">Download</span>
-            </div>
-        </a>`;
-    }).join('');
-
     /* OPEN KIT DETAIL */
     function openKit(id) {
         const k = kits[id];
         if (!k) return;
         document.getElementById('kitTitle').textContent = k.title;
         document.getElementById('kitImage').src = k.image;
+        document.getElementById('kitImage2').src = k.image2 || k.image;
         document.getElementById('kitDesc').innerHTML = k.desc;
         document.getElementById('kitLink1').href = k.link1;
         document.getElementById('kitLink2').href = k.link2;
@@ -987,7 +1191,7 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
         showScreen('kitDetail', false);
     }
 
-    /* COPY LINK TO EXACT KIT CARD */
+    /* COPY LINK */
     function copyKitLink(id, btn) {
         const baseUrl = location.href.split('#')[0];
         const directUrl = baseUrl + '#' + id;
@@ -1025,7 +1229,7 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
         document.body.removeChild(ta);
     }
 
-    /* LAND ON EXACT KIT CARD WHEN SHARED LINK IS OPENED */
+    /* LAND ON KIT CARD */
     function handleHash() {
         const hash = location.hash.replace('#', '');
         if (!hash) return;
@@ -1050,26 +1254,54 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
     window.addEventListener('hashchange', handleHash);
     handleHash();
 
-    /* MUSIC PREVIEW */
-    const previewMusic = document.getElementById('previewMusic');
-    const previewBtn = document.getElementById('previewBtn');
-    let previewPlaying = false;
+    /* LOCKED AUTO-SLIDE AD CAROUSEL (1 -> 9 -> 1) */
+    function initLockedAdCarousel(carouselEl, intervalMs) {
+        const track = carouselEl.querySelector('.ad-track');
+        if (!track || !track.children.length) return;
 
-    function togglePreview() {
-        if (previewPlaying) {
-            previewMusic.pause();
-            previewMusic.currentTime = 0;
-            previewBtn.textContent = '▶';
-        } else {
-            previewMusic.play();
-            previewBtn.textContent = '❚❚';
+        const firstClone = track.children[0].cloneNode(true);
+        track.appendChild(firstClone);
+
+        const realTotal = track.children.length - 1;
+        let index = 0;
+        let autoTimer = null;
+        let isResetting = false;
+
+        function setTransform(animate) {
+            track.style.transition = animate ? 'transform 0.45s ease' : 'none';
+            track.style.transform = 'translateX(-' + (index * 100) + '%)';
         }
-        previewPlaying = !previewPlaying;
+
+        function nextSlide() {
+            if (isResetting) return;
+            index++;
+            setTransform(true);
+
+            if (index === realTotal) {
+                isResetting = true;
+                setTimeout(() => {
+                    track.style.transition = 'none';
+                    index = 0;
+                    track.style.transform = 'translateX(0%)';
+                    void track.offsetWidth;
+                    isResetting = false;
+                }, 460);
+            }
+        }
+
+        function startAuto() {
+            if (autoTimer) clearInterval(autoTimer);
+            autoTimer = setInterval(nextSlide, intervalMs || 4000);
+        }
+
+        setTransform(false);
+        startAuto();
     }
 
-    /* GENERAL CAROUSEL FUNCTION */
+    /* SHOWCASE CAROUSEL */
     function initCarousel(carouselEl, intervalMs) {
-        const track = carouselEl.querySelector('.carousel-track') || carouselEl.querySelector('.ad-track');
+        const track = carouselEl.querySelector('.carousel-track');
+        if (!track) return;
         const total = track.children.length;
         let index = 0;
         let autoTimer = null;
@@ -1124,7 +1356,6 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
         carouselEl.addEventListener('touchend', (e) => pointerUp(e.changedTouches[0].clientX));
 
         carouselEl.addEventListener('mousedown', (e) => {
-            e.preventDefault();
             pointerDown(e.clientX);
         });
 
@@ -1134,10 +1365,9 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
         startAuto();
     }
 
-    /* INIT ALL SLIDERS */
     initCarousel(document.getElementById('showcaseRow1'), 3000);
     initCarousel(document.getElementById('showcaseRow2'), 3600);
-    initCarousel(document.getElementById('adSlider'), 4000); /* AD SLOT SLIDES EVERY 4s */
+    initLockedAdCarousel(document.getElementById('adSlider'), 4000);
 
     /* SWIPE BETWEEN SHOWCASE AND KITS ONLY */
     (function () {
@@ -1147,7 +1377,7 @@ If you want to modify textures yourself (such as faces, kits), you need to deal 
         let skipSwipe = false;
 
         area.addEventListener('touchstart', (e) => {
-            if (e.target.closest('.carousel') || e.target.closest('.ad-slot')) {
+            if (e.target.closest('.carousel')) {
                 skipSwipe = true;
                 return;
             }
